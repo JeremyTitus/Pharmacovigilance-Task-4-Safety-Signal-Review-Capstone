@@ -12,7 +12,7 @@
 | File | Purpose |
 |---|---|
 | `README.md` | Signal-review briefing |
-| `analysis-summary.csv` | Computed summary behind every number here |
+| `analysis-summary.md` | Computed summary behind every number here |
 | `adverse_drug_reactions_sample.csv` | Original source, unchanged |
 
 ## 1. Dataset overview
@@ -161,5 +161,5 @@ Two of eight reports (25%) in this synthetic case series describe serious haemor
 
 ## 9. Files
 
-- `analysis-summary.csv` — computed summary behind every number in this briefing
+- `analysis-summary.md` — computed summary behind every number in this briefing
 - `adverse_drug_reactions_sample.csv` — original source, unchanged
