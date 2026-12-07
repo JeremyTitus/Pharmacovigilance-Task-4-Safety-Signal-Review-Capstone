@@ -1,4 +1,4 @@
-# Pharmacovigilance Task 4 — Safety Signal Review Capstone
+# Safety Signal Review Capstone
 
 **Track:** Pharmacovigilance
 **Source dataset:** `adverse_drug_reactions_sample.csv` (8 case reports, ADR-9001 to ADR-9008)
